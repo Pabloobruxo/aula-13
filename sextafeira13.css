@@ -1,0 +1,42 @@
+.caixa {
+    justify-content: center;
+    text-align: center;
+    display: flex;
+}
+
+.elemento {
+    background-color: #7099c7;
+    margin: 10px;
+    padding: 30px;
+
+    
+    margin: 10px;
+    padding: 10px;
+    background: rgba(78, 89, 100, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(48, 59, 59, 0.4);
+
+}
+
+.header {
+    text-align: center;
+    color: white
+}
+
+.caixa img{
+    height: 225px;
+    width: 200px;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.nome {
+    color: white;
+}
+body {
+    background-image: url('pdidy.avif');
+    background-size: cover;      /* Preenche a div mantendo proporção */
+    background-position: center;
+    background-repeat: no-repeat;/* Evita repetição */
+
+}
